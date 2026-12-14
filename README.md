@@ -12,8 +12,8 @@
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=revanth-2-8-8-6&style=for-the-badge&color=00f7ff&label=PROFILE+VIEWS)
-![Freelance](https://img.shields.io/badge/Open%20to-Freelance-39ff14?style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=revanth-2-8-8-6&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS)
+![Freelance](https://img.shields.io/badge/Open%20to-Freelance-FFB454?style=for-the-badge)
 
 </div>
 
