@@ -100,7 +100,7 @@ Want to collaborate? [Say hi!](https://github.com/revanth-2-8-8-6)
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=revanth-2-8-8-6&theme=tokyo-night&hide_border=true&bg_color=0d1117" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=revanth-2-8-8-6&theme=tokyonight" width="100%"/>
 
 </div>
 
