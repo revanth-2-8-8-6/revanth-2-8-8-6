@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=240&section=header&text=Hey%2C%20I'm%20Revanth%20❤️&fontSize=55&fontAlignY=38&desc=ML%20%7C%20Python%20%7C%20Automation%20%7C%20AI&descAlignY=58&animation=fadeIn&fontColor=ffffff" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,50:be185d,100:ea580c&height=240&section=header&text=Hey%2C%20I'm%20Revanth%20❤️&fontSize=55&fontAlignY=38&desc=ML%20%7C%20Python%20%7C%20Automation%20%7C%20AI&descAlignY=58&animation=fadeIn&fontColor=ffffff" width="100%"/>
 <img src="image.jpg" width="190" alt="Revanth"/>
 
 <br/>
