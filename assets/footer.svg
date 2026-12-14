@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4c1d95"/>
+      <stop offset="50%" stop-color="#be185d"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Sun -->
+  <circle cx="1100" cy="34" r="16" fill="#fde68a">
+    <animate attributeName="r" values="16;19;16" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Stars -->
+  <circle cx="120" cy="28" r="2" fill="#ffffff">
+    <animate attributeName="opacity" values="1;0.2;1" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="300" cy="18" r="1.5" fill="#ffffff">
+    <animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="820" cy="24" r="2" fill="#ffffff">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Back wave (moves right) -->
+  <path fill="url(#sea)" fill-opacity="0.55" d="M0 92 Q60 72 120 92 T240 92 T360 92 T480 92 T600 92 T720 92 T840 92 T960 92 T1080 92 T1200 92 T1320 92 L1320 160 L0 160 Z">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-240 0" dur="4s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Boat (bobs up and down) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" values="530 58;530 52;530 58" dur="2s" repeatCount="indefinite"/>
+    <line x1="30" y1="0" x2="30" y2="-40" stroke="#fde68a" stroke-width="3"/>
+    <path d="M32 -38 L32 -4 L56 -4 Z" fill="#ffffff"/>
+    <path d="M28 -30 L6 -4 L28 -4 Z" fill="#fde68a"/>
+    <path d="M0 0 L60 0 L50 22 L10 22 Z" fill="#7c2d12"/>
+    <rect x="2" y="0" width="56" height="4" fill="#fbbf24"/>
+  </g>
+
+  <!-- Front wave (moves left) -->
+  <path fill="#be185d" fill-opacity="0.8" d="M0 104 Q60 88 120 104 T240 104 T360 104 T480 104 T600 104 T720 104 T840 104 T960 104 T1080 104 T1200 104 T1320 104 L1320 160 L0 160 Z">
+    <animateTransform attributeName="transform" type="translate" from="-240 0" to="0 0" dur="3s" repeatCount="indefinite"/>
+  </path>
+</svg>
