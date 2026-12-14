@@ -7,7 +7,7 @@
 <br/>
 
 <a href="https://github.com/revanth-2-8-8-6">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Building+useful+things+🚀;Learning+in+public+📚;Automating+boring+stuff+with+n8n+⚙️;Python+%2B+AI+%3D+❤️;Open+for+freelance+%26+consulting+💼" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Building+useful+things;Learning+in+public;Automating+boring+stuff+with+n8n;Python+%2B+AI+%3D+Magic;Open+for+freelance+%26+consulting" alt="Typing SVG" />
 </a>
 
 <br/><br/>
