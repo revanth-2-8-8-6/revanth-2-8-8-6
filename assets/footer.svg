@@ -1,45 +1,139 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" preserveAspectRatio="xMidYMid slice">
+GitHub strips custom CSS positioning from READMEs, so you can't float an emoji or GIF directly on top of the `capsule-render` image.
+
+Instead, you can replace the footer with a **custom animated SVG file** (`footer.svg`) in your repo. It renders layered, moving gradient waves with a cute sailboat bobbing and sailing across them — and works natively on GitHub.
+
+---
+
+## Step 1: Create `footer.svg`
+
+1. Open **https://github.com/revanth-2-8-8-6/revanth-2-8-8-6**
+2. Click **Add file → Create new file**.
+3. In the filename box, type **`footer.svg`**.
+4. Copy and paste this entire code into the editor:
+
+```xml
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160">
   <defs>
-    <linearGradient id="sea" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#4c1d95"/>
-      <stop offset="50%" stop-color="#be185d"/>
-      <stop offset="100%" stop-color="#ea580c"/>
+    <linearGradient id="waveGradBack" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="33%" stop-color="#6366f1" />
+      <stop offset="66%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <linearGradient id="waveGradFront" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="repeat">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="33%" stop-color="#4f46e5" />
+      <stop offset="66%" stop-color="#db2777" />
+      <stop offset="100%" stop-color="#0284c7" />
     </linearGradient>
   </defs>
 
-  <!-- Sun -->
-  <circle cx="1100" cy="34" r="16" fill="#fde68a">
-    <animate attributeName="r" values="16;19;16" dur="3s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- Stars -->
-  <circle cx="120" cy="28" r="2" fill="#ffffff">
-    <animate attributeName="opacity" values="1;0.2;1" dur="2.5s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="300" cy="18" r="1.5" fill="#ffffff">
-    <animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="820" cy="24" r="2" fill="#ffffff">
-    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- Back wave (moves right) -->
-  <path fill="url(#sea)" fill-opacity="0.55" d="M0 92 Q60 72 120 92 T240 92 T360 92 T480 92 T600 92 T720 92 T840 92 T960 92 T1080 92 T1200 92 T1320 92 L1320 160 L0 160 Z">
-    <animateTransform attributeName="transform" type="translate" from="0 0" to="-240 0" dur="4s" repeatCount="indefinite"/>
-  </path>
-
-  <!-- Boat (bobs up and down) -->
+  <!-- Back wave -->
   <g>
-    <animateTransform attributeName="transform" type="translate" values="530 58;530 52;530 58" dur="2s" repeatCount="indefinite"/>
-    <line x1="30" y1="0" x2="30" y2="-40" stroke="#fde68a" stroke-width="3"/>
-    <path d="M32 -38 L32 -4 L56 -4 Z" fill="#ffffff"/>
-    <path d="M28 -30 L6 -4 L28 -4 Z" fill="#fde68a"/>
-    <path d="M0 0 L60 0 L50 22 L10 22 Z" fill="#7c2d12"/>
-    <rect x="2" y="0" width="56" height="4" fill="#fbbf24"/>
+    <path
+      d="M 0 92 C 100 78, 200 78, 300 92 C 400 106, 500 106, 600 92 C 700 78, 800 78, 900 92 C 1000 106, 1100 106, 1200 92 C 1300 78, 1400 78, 1500 92 C 1600 106, 1700 106, 1800 92 C 1900 78, 2000 78, 2100 92 C 2200 106, 2300 106, 2400 92 L 2400 170 L 0 170 Z"
+      fill="url(#waveGradBack)"
+      opacity="0.55"
+    />
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      from="0 0"
+      to="-1200 0"
+      dur="18s"
+      repeatCount="indefinite"
+    />
   </g>
 
-  <!-- Front wave (moves left) -->
-  <path fill="#be185d" fill-opacity="0.8" d="M0 104 Q60 88 120 104 T240 104 T360 104 T480 104 T600 104 T720 104 T840 104 T960 104 T1080 104 T1200 104 T1320 104 L1320 160 L0 160 Z">
-    <animateTransform attributeName="transform" type="translate" from="-240 0" to="0 0" dur="3s" repeatCount="indefinite"/>
-  </path>
+  <!-- Cute little sailboat -->
+  <g transform="translate(0, 90)">
+    <g>
+      <animateTransform
+        attributeName="transform"
+        type="translate"
+        from="-80 0"
+        to="1280 0"
+        dur="18s"
+        repeatCount="indefinite"
+      />
+      <g>
+        <animateTransform
+          attributeName="transform"
+          type="translate"
+          values="0 -4; 0 4; 0 -4"
+          keyTimes="0; 0.5; 1"
+          calcMode="spline"
+          keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"
+          dur="2.8s"
+          repeatCount="indefinite"
+        />
+        <g>
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            values="-5 0 0; 5 0 0; -5 0 0"
+            keyTimes="0; 0.5; 1"
+            calcMode="spline"
+            keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"
+            dur="3.4s"
+            repeatCount="indefinite"
+          />
+          <rect x="-2" y="-56" width="4" height="52" rx="2" fill="#92400E" />
+          <path d="M -2 -55 L -15 -50 L -2 -45 Z" fill="#FB7185" />
+          <path d="M -2 -51 L -26 -11 Q -12 -15 -2 -11 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5" stroke-linejoin="round" />
+          <path d="M 2 -45 L 24 -11 Q 11 -14 2 -11 Z" fill="#FEF3C7" stroke="#94A3B8" stroke-width="1.5" stroke-linejoin="round" />
+          <path d="M -29 -7 Q 0 -3 34 -8 L 23 11 Q 0 14 -23 11 Z" fill="#F59E0B" stroke="#78350F" stroke-width="1.5" stroke-linejoin="round" />
+          <path d="M -27 -4 Q 0 0 32 -5 L 30 -1 Q 0 3 -25 0 Z" fill="#FFFFFF" opacity="0.9" />
+          <circle cx="-8" cy="5" r="2.2" fill="#38BDF8" stroke="#78350F" stroke-width="1" />
+          <circle cx="8" cy="5" r="2.2" fill="#38BDF8" stroke="#78350F" stroke-width="1" />
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Front wave -->
+  <g>
+    <path
+      d="M 0 102 C 65 112, 135 112, 200 102 C 265 92, 335 92, 400 102 C 465 112, 535 112, 600 102 C 665 92, 735 92, 800 102 C 865 112, 935 112, 1000 102 C 1065 92, 1135 92, 1200 102 C 1265 112, 1335 112, 1400 102 C 1465 92, 1535 92, 1600 102 C 1665 112, 1735 112, 1800 102 C 1865 92, 1935 92, 2000 102 C 2065 112, 2135 112, 2200 102 C 2265 92, 2335 92, 2400 102 L 2400 170 L 0 170 Z"
+      fill="url(#waveGradFront)"
+      opacity="0.92"
+    />
+    <animateTransform
+      attributeName="transform"
+      type="translate"
+      from="0 0"
+      to="-1200 0"
+      dur="12s"
+      repeatCount="indefinite"
+    />
+  </g>
 </svg>
+```
+
+5. Click **Commit changes**.
+
+---
+
+## Step 2: Update your `README.md`
+
+1. Open `README.md` (pencil icon).
+2. Scroll to the bottom and delete your old footer line:
+   ```html
+   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" width="100%"/>
+   ```
+3. Replace it with this:
+
+```html
+<img src="footer.svg" width="100%" alt="Floating boat footer"/>
+```
+
+4. Click **Commit changes**, then open your profile and hard-refresh with **Cmd + Shift + R**.
+
+---
+
+## Optional tweaks in `footer.svg`
+
+- **Change water colors:** edit the `stop-color` hex codes inside `waveGradBack` and `waveGradFront` (keep the `0%` and `100%` colors identical so the wave loops smoothly).
+- **Change boat speed:** in the `from="-80 0" to="1280 0"` block, change `dur="18s"` (`12s` = faster, `26s` = slower).
+
+Want the wave colors adjusted to match a specific banner gradient, or something else floating next to the boat (like a tiny whale or rubber duck)?
