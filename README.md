@@ -90,7 +90,7 @@ Want to collaborate? [Say hi!](https://github.com/revanth-2-8-8-6)
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=revanth-2-8-8-6&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
 <br/>
-
+<img src="https://streak-stats.demolab.com?user=revanth-2-8-8-6&theme=tokyonight&hide_border=true&background=0d1117&hide_current_streak=true&hide_longest_streak=true&v=6" alt="Total contributions" />
 
 
 </div>
