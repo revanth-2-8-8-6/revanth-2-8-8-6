@@ -92,7 +92,7 @@ Want to collaborate? [Say hi!](https://github.com/revanth-2-8-8-6)
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=revanth-2-8-8-6&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak stats" />
+<img src="https://streak-stats.demolab.com?user=revanth-2-8-8-6&theme=tokyonight&hide_border=true&background=0d1117&v=4" alt="Streak stats" />
 
 </div>
 ## 📈 Activity Graph
