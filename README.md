@@ -120,7 +120,7 @@ Want to collaborate? [Say hi!](https://github.com/revanth-2-8-8-6)
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-revanth--2--8--8--6-181717?style=for-the-badge&logo=github)](https://github.com/revanth-2-8-8-6)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)]([https://linkedin.com/in/](https://www.linkedin.com/in/revanth-p-4699aa352/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/revanth-p-4699aa352/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](revanthp288@gmail.com)
 
 <br/>
