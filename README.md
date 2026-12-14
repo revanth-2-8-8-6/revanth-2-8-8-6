@@ -13,7 +13,6 @@
 <br/><br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=revanth-2-8-8-6&style=for-the-badge&color=00f7ff&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/revanth-2-8-8-6?style=for-the-badge&logo=github&color=ff00c8)
 ![Freelance](https://img.shields.io/badge/Open%20to-Freelance-39ff14?style=for-the-badge)
 
 </div>
