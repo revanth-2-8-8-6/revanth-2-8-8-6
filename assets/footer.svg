@@ -1,17 +1,3 @@
-GitHub strips custom CSS positioning from READMEs, so you can't float an emoji or GIF directly on top of the `capsule-render` image.
-
-Instead, you can replace the footer with a **custom animated SVG file** (`footer.svg`) in your repo. It renders layered, moving gradient waves with a cute sailboat bobbing and sailing across them — and works natively on GitHub.
-
----
-
-## Step 1: Create `footer.svg`
-
-1. Open **https://github.com/revanth-2-8-8-6/revanth-2-8-8-6**
-2. Click **Add file → Create new file**.
-3. In the filename box, type **`footer.svg`**.
-4. Copy and paste this entire code into the editor:
-
-```xml
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160">
   <defs>
     <linearGradient id="waveGradBack" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="repeat">
@@ -108,32 +94,3 @@ Instead, you can replace the footer with a **custom animated SVG file** (`footer
     />
   </g>
 </svg>
-```
-
-5. Click **Commit changes**.
-
----
-
-## Step 2: Update your `README.md`
-
-1. Open `README.md` (pencil icon).
-2. Scroll to the bottom and delete your old footer line:
-   ```html
-   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" width="100%"/>
-   ```
-3. Replace it with this:
-
-```html
-<img src="footer.svg" width="100%" alt="Floating boat footer"/>
-```
-
-4. Click **Commit changes**, then open your profile and hard-refresh with **Cmd + Shift + R**.
-
----
-
-## Optional tweaks in `footer.svg`
-
-- **Change water colors:** edit the `stop-color` hex codes inside `waveGradBack` and `waveGradFront` (keep the `0%` and `100%` colors identical so the wave loops smoothly).
-- **Change boat speed:** in the `from="-80 0" to="1280 0"` block, change `dur="18s"` (`12s` = faster, `26s` = slower).
-
-Want the wave colors adjusted to match a specific banner gradient, or something else floating next to the boat (like a tiny whale or rubber duck)?
