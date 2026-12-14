@@ -1,96 +1,37 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160">
   <defs>
-    <linearGradient id="waveGradBack" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="repeat">
-      <stop offset="0%" stop-color="#0ea5e9" />
-      <stop offset="33%" stop-color="#6366f1" />
-      <stop offset="66%" stop-color="#ec4899" />
-      <stop offset="100%" stop-color="#0ea5e9" />
-    </linearGradient>
-    <linearGradient id="waveGradFront" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0" spreadMethod="repeat">
-      <stop offset="0%" stop-color="#0284c7" />
-      <stop offset="33%" stop-color="#4f46e5" />
-      <stop offset="66%" stop-color="#db2777" />
-      <stop offset="100%" stop-color="#0284c7" />
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4c1d95"/>
+      <stop offset="0.5" stop-color="#be185d"/>
+      <stop offset="1" stop-color="#ea580c"/>
     </linearGradient>
   </defs>
 
-  <!-- Back wave -->
-  <g>
-    <path
-      d="M 0 92 C 100 78, 200 78, 300 92 C 400 106, 500 106, 600 92 C 700 78, 800 78, 900 92 C 1000 106, 1100 106, 1200 92 C 1300 78, 1400 78, 1500 92 C 1600 106, 1700 106, 1800 92 C 1900 78, 2000 78, 2100 92 C 2200 106, 2300 106, 2400 92 L 2400 170 L 0 170 Z"
-      fill="url(#waveGradBack)"
-      opacity="0.55"
-    />
-    <animateTransform
-      attributeName="transform"
-      type="translate"
-      from="0 0"
-      to="-1200 0"
-      dur="18s"
-      repeatCount="indefinite"
-    />
-  </g>
+  <rect width="1200" height="160" fill="url(#sky)"/>
 
-  <!-- Cute little sailboat -->
-  <g transform="translate(0, 90)">
-    <g>
-      <animateTransform
-        attributeName="transform"
-        type="translate"
-        from="-80 0"
-        to="1280 0"
-        dur="18s"
-        repeatCount="indefinite"
-      />
-      <g>
-        <animateTransform
-          attributeName="transform"
-          type="translate"
-          values="0 -4; 0 4; 0 -4"
-          keyTimes="0; 0.5; 1"
-          calcMode="spline"
-          keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"
-          dur="2.8s"
-          repeatCount="indefinite"
-        />
-        <g>
-          <animateTransform
-            attributeName="transform"
-            type="rotate"
-            values="-5 0 0; 5 0 0; -5 0 0"
-            keyTimes="0; 0.5; 1"
-            calcMode="spline"
-            keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"
-            dur="3.4s"
-            repeatCount="indefinite"
-          />
-          <rect x="-2" y="-56" width="4" height="52" rx="2" fill="#92400E" />
-          <path d="M -2 -55 L -15 -50 L -2 -45 Z" fill="#FB7185" />
-          <path d="M -2 -51 L -26 -11 Q -12 -15 -2 -11 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5" stroke-linejoin="round" />
-          <path d="M 2 -45 L 24 -11 Q 11 -14 2 -11 Z" fill="#FEF3C7" stroke="#94A3B8" stroke-width="1.5" stroke-linejoin="round" />
-          <path d="M -29 -7 Q 0 -3 34 -8 L 23 11 Q 0 14 -23 11 Z" fill="#F59E0B" stroke="#78350F" stroke-width="1.5" stroke-linejoin="round" />
-          <path d="M -27 -4 Q 0 0 32 -5 L 30 -1 Q 0 3 -25 0 Z" fill="#FFFFFF" opacity="0.9" />
-          <circle cx="-8" cy="5" r="2.2" fill="#38BDF8" stroke="#78350F" stroke-width="1" />
-          <circle cx="8" cy="5" r="2.2" fill="#38BDF8" stroke="#78350F" stroke-width="1" />
-        </g>
-      </g>
+  <!-- back wave -->
+  <path fill="#ffffff" fill-opacity="0.25"
+    d="M0 95 Q75 75 150 95 T300 95 T450 95 T600 95 T750 95 T900 95 T1050 95 T1200 95 T1350 95 T1500 95 T1650 95 T1800 95 T1950 95 T2100 95 T2250 95 T2400 95 L2400 160 L0 160 Z">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="14s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- boat: sails left to right -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" from="-100 0" to="1300 0" dur="20s" repeatCount="indefinite"/>
+    <!-- boat: bobs up and down -->
+    <g transform="translate(0,86)">
+      <animateTransform attributeName="transform" type="translate" values="0 80; 0 86; 0 80" dur="3s" repeatCount="indefinite"/>
+      <rect x="-2" y="-50" width="4" height="48" fill="#7c2d12"/>
+      <path d="M2 -48 L28 -8 L2 -8 Z" fill="#ffffff"/>
+      <path d="M-2 -40 L-22 -8 L-2 -8 Z" fill="#fde68a"/>
+      <path d="M-30 -5 L32 -5 L22 10 L-20 10 Z" fill="#f59e0b" stroke="#78350f" stroke-width="1.5"/>
+      <path d="M-2 -50 L-14 -45 L-2 -40 Z" fill="#fb7185"/>
     </g>
   </g>
 
-  <!-- Front wave -->
-  <g>
-    <path
-      d="M 0 102 C 65 112, 135 112, 200 102 C 265 92, 335 92, 400 102 C 465 112, 535 112, 600 102 C 665 92, 735 92, 800 102 C 865 112, 935 112, 1000 102 C 1065 92, 1135 92, 1200 102 C 1265 112, 1335 112, 1400 102 C 1465 92, 1535 92, 1600 102 C 1665 112, 1735 112, 1800 102 C 1865 92, 1935 92, 2000 102 C 2065 112, 2135 112, 2200 102 C 2265 92, 2335 92, 2400 102 L 2400 170 L 0 170 Z"
-      fill="url(#waveGradFront)"
-      opacity="0.92"
-    />
-    <animateTransform
-      attributeName="transform"
-      type="translate"
-      from="0 0"
-      to="-1200 0"
-      dur="12s"
-      repeatCount="indefinite"
-    />
-  </g>
+  <!-- front wave -->
+  <path fill="#0d1117" fill-opacity="0.55"
+    d="M0 110 Q50 95 100 110 T200 110 T300 110 T400 110 T500 110 T600 110 T700 110 T800 110 T900 110 T1000 110 T1100 110 T1200 110 T1300 110 T1400 110 T1500 110 T1600 110 T1700 110 T1800 110 T1900 110 T2000 110 T2100 110 T2200 110 T2300 110 T2400 110 L2400 160 L0 160 Z">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="9s" repeatCount="indefinite"/>
+  </path>
 </svg>
