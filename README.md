@@ -125,6 +125,5 @@ Want to collaborate? [Say hi!](https://github.com/revanth-2-8-8-6)
 
 *Small, useful work over vague claims.* 
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=120&section=footer" width="100%"/>
-
+<img src="assets/footer.svg" width="100%"/>
 </div>
