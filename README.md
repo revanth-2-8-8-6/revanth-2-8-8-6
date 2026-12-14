@@ -83,19 +83,18 @@ Want to collaborate? [Say hi!](https://github.com/revanth-2-8-8-6)
 
 ## 📊 GitHub Stats
 
+## 📊 GitHub Stats
+
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=revanth-2-8-8-6&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&hide_rank=true" alt="Revanth's GitHub stats" />
-
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=revanth-2-8-8-6&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&hide_rank=true" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=revanth-2-8-8-6&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=revanth-2-8-8-6&theme=tokyonight&hide_border=true&background=0d1117" />
+<img src="https://streak-stats.demolab.com?user=revanth-2-8-8-6&theme=tokyonight&hide_border=true&background=0d1117" alt="Streak stats" />
 
 </div>
-
----
-
 ## 📈 Activity Graph
 
 <div align="center">
