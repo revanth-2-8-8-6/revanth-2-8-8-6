@@ -125,5 +125,5 @@ Want to collaborate? [Say hi!](https://github.com/revanth-2-8-8-6)
 
 *Small, useful work over vague claims.* 
 
-<img src="footer.svg" width="100%" alt="Floating boat footer"/>
+<img src="https://raw.githubusercontent.com/revanth-2-8-8-6/revanth-2-8-8-6/main/footer.svg?v=2" width="100%" alt="Floating boat footer"/>
 </div>
