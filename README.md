@@ -65,8 +65,8 @@ Automated resume-processing workflow using **n8n**.
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 [Lab-Programs-Full-Stack](https://github.com/revanth-2-8-8-6/Lab-Programs-Full-Stack)
-Full stack development lab programs.
+### 📖 [AI Story Generator](https://github.com/revanth-2-8-8-6/Image-to-Story-Generation-using-ai)
+Generates creative stories from a simple prompt using **AI**.
 
 </td>
 <td width="50%" valign="top">
