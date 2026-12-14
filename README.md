@@ -22,18 +22,24 @@
 
 ## 👾 About Me
 
-```python
-class Revanth:
-    def __init__(self):
-        self.role     = "Freelance Developer & Consultant"
-        self.focus    = ["Full Stack", "AI Support Tools", "Workflow Automation"]
-        self.learning = ["Docker", "LLM apps", "System design"]
-        self.motto    = "Small, useful work over vague claims."
+> **"I turn messy, repetitive work into clean, automated systems."**
 
-    def say_hi(self):
-        return "Let's build something awesome together! 🚀"
+```json
+{
+  "name": "Revanth",
+  "role": "Freelance Developer & Consultant",
+  "currently_building": ["AI support assistant", "n8n automation workflows"],
+  "learning": ["Docker", "LLM apps", "System design"],
+  "open_to": ["Freelance projects", "Consulting", "Collaborations"],
+  "motto": "Small, useful work over vague claims."
+}
 ```
 
+- 🔭 **Building:** AI-powered support tools and workflow automations
+- 🌱 **Learning:** Docker, LLM apps, and system design
+- 💼 **Available for:** freelance work and consulting
+- 💬 **Ask me about:** Python, full stack basics, n8n automation
+- ⚡ **Fun fact:** I'd rather ship something small and useful than talk about something big
 ---
 
 ## 🛠️ Tech Arsenal
