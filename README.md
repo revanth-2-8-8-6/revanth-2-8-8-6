@@ -80,7 +80,7 @@ Want to collaborate? [Say hi!](https://github.com/revanth-2-8-8-6)
 
 ---
 
-## 📊 GitHub Stats
+
 
 ## 📊 GitHub Stats
 
